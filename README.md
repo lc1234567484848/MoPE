@@ -90,3 +90,21 @@ For validation, `--data-root` is the parent directory for the `path` entries in 
 python val_mope.py --dataset weather --data-root "/data/Diverse-Weather/YOLO格式" --device 0 --batch 32
 python val_mope.py --dataset artistic --data-root "/data" --device 0 --batch 32
 ```
+
+## License
+
+The code in this repository is licensed under the [GNU Affero General Public License v3.0](LICENSE). See the [third-party notices](ultralytics/nn/NOTICE.txt) for attribution. Third-party datasets and model weights retain their respective licenses.
+
+## Citation
+
+If you use MoPE in your research, please cite our [ICLR 2027 paper](https://openreview.net/forum?id=Edbm1wp43K).
+
+```bibtex
+@inproceedings{li2027mope,
+  title     = {Mixture of Prototype Experts with Preference-Guided Routing for Single Domain Generalized Object Detection},
+  author    = {Li, Chun and Ye, Mao and Ji, Luping and Cao, Sheng and Li, Shuai and Zhu, Xiatian},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=Edbm1wp43K}
+}
+```

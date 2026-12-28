@@ -90,3 +90,21 @@ python train_mope.py --dataset artistic --data-root "/data/pascal_voc" --device 
 python val_mope.py --dataset weather --data-root "/data/Diverse-Weather/YOLO格式" --device 0 --batch 32
 python val_mope.py --dataset artistic --data-root "/data" --device 0 --batch 32
 ```
+
+## 许可证
+
+本仓库代码采用 [GNU Affero General Public License v3.0](LICENSE) 许可证。第三方代码的署名信息见[第三方声明](ultralytics/nn/NOTICE.txt)。第三方数据集和模型权重沿用各自的许可证。
+
+## 引用
+
+如果您在研究中使用了 MoPE，请引用我们的 [ICLR 2027 论文](https://openreview.net/forum?id=Edbm1wp43K)。
+
+```bibtex
+@inproceedings{li2027mope,
+  title     = {Mixture of Prototype Experts with Preference-Guided Routing for Single Domain Generalized Object Detection},
+  author    = {Li, Chun and Ye, Mao and Ji, Luping and Cao, Sheng and Li, Shuai and Zhu, Xiatian},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=Edbm1wp43K}
+}
+```
