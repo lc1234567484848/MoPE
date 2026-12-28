@@ -1,0 +1,23 @@
+train:
+- images/train
+- ../generated_Daytime_Foggy/images/train
+- ../generated_Dusk_Rainy/images/train
+- ../generated_Night_Rainy/images/train
+- ../generated_Night_Sunny/images/train
+val: images/val
+prototype_preferences:
+  train:
+  - prototype_preferences/train.jsonl
+  - ../generated_Daytime_Foggy/prototype_preferences/train.jsonl
+  - ../generated_Dusk_Rainy/prototype_preferences/train.jsonl
+  - ../generated_Night_Rainy/prototype_preferences/train.jsonl
+  - ../generated_Night_Sunny/prototype_preferences/train.jsonl
+nc: 7
+names:
+- person
+- car
+- bike
+- rider
+- motor
+- bus
+- truck

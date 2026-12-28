@@ -1,0 +1,43 @@
+Third-party notices for ultralytics/nn
+
+This PyTorch implementation is adapted for the MoPE-L release. Original file notices are preserved here.
+
+__init__.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+autobackend.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+modules/__init__.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+modules/block.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+modules/conv.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+modules/head.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+modules/moe/__init__.py
+# 🐧Please note that this file has been modified by Tencent on 2026/01/16. All Tencent Modifications are Copyright (C) 2026 Tencent.
+# 🐧Please note that this file has been modified by Tencent on 2026/01/09. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+modules/moe/experts.py
+# 🐧Please note that this file has been modified by Tencent on 2026/02/07. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+modules/moe/loss.py
+# 🐧Please note that this file has been modified by Tencent on 2026/02/13. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+modules/moe/modules.py
+# 🐧Please note that this file has been modified by Tencent on 2026/02/13. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+modules/moe/routers.py
+# 🐧Please note that this file has been modified by Tencent on 2026/02/07. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+modules/moe/utils.py (merged into modules/moe/routers.py)
+# 🐧Please note that this file has been modified by Tencent on 2026/01/18. All Tencent Modifications are Copyright (C) 2026 Tencent.
+
+tasks.py
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license

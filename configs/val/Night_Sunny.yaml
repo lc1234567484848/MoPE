@@ -1,0 +1,12 @@
+path: Night_Sunny
+train: null
+val: images/val
+nc: 7
+names:
+  0: person
+  1: car
+  2: bike
+  3: rider
+  4: motor
+  5: bus
+  6: truck
